@@ -1,0 +1,11 @@
+services:
+  money-bot:
+    build: .
+    container_name: money-bot
+    user: "1000:1000"
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./backups:/app/backups

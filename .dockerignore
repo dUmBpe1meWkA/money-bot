@@ -1,0 +1,13 @@
+.env
+.env.*
+.git
+.venv
+venv
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.sqlite3
+data/*.sqlite3-*
+backups/*.sqlite3
+vpn/
+*.log

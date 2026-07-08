@@ -1,0 +1,17 @@
+.env
+.env.*
+data/*.sqlite3
+data/*.sqlite3-*
+backups/*.sqlite3
+vpn/*.conf
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.idea/
+.vscode/
+*.log
