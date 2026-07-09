@@ -1,8 +1,12 @@
 # Money Bot
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Personal Telegram bot for tracking cash balance, expenses, savings, reports, and daily spending limits.
 
 The bot is intentionally simple: deterministic command and text parsing are the primary interface, and financial state is stored locally in SQLite.
+
+Portfolio: [lu3x.duckdns.org](https://lu3x.duckdns.org/)
 
 ## Features
 
@@ -158,3 +162,7 @@ If Telegram access must be routed through an existing VPN container, set Docker 
 The deterministic parser remains the source of truth. The optional response rewriter can only rephrase already prepared responses and is disabled by default.
 
 It must not make financial decisions or mutate financial state.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
