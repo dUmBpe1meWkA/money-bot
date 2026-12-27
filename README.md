@@ -6,7 +6,7 @@ Personal Telegram bot for tracking cash balance, expenses, savings, reports, and
 
 The bot is intentionally simple: deterministic command and text parsing are the primary interface, and financial state is stored locally in SQLite.
 
-Portfolio: [lu3x.duckdns.org](https://lu3x.duckdns.org/)
+Portfolio: [portfolio.lu3x.space](https://portfolio.lu3x.space/)
 
 ## Features
 
